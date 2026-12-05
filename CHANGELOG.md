@@ -5,6 +5,7 @@
 - Thesis Table 4.9 (naive cache-everything baseline): the warm access time of a cached relationship is now its mean measured warm access time (`avg_warm_ms` over the ten runs). Up to v1.4.1 it was estimated as mean cold time x (1 - mean speedup), which is not the same quantity because the mean of per-run ratios differs from the ratio of the means. Results: iTeams naive 12.270 ms, model 12.137 ms, improvement 0.133 ms (1.08%, unchanged); Khairat naive 10.462 ms, model 10.071 ms, improvement 0.391 ms (3.74%, previously 4.61%); VBS 5.590 ms for both (0.00%, unchanged). The same change applies to the with-exclusions comparison in `supplementary_analyses.py` (iTeams 0.724 ms, 4.91%). Changed in `reproduce_thesis.py` and `supplementary_analyses.py`.
 - Figure 4.5 redrawn (`plot_figures.py`, `figures/fig4_5_effect_size.png`): larger labels, labels that do not overlap, 300 dpi. Values unchanged.
 - No raw data, harness code, classification or other statistic changed.
+- README corrected (December 2026): null-share threshold range stated as 0.63 to 1.00, as in the thesis. No data, code or result changed.
 
 ## 1.4.1 (November 2026), matches thesis v68
 
